@@ -1,0 +1,80 @@
+ /* Designing background and style for html */
+ /* add a fade effect */ 
+ /* https://www.geeksforgeeks.org/css/how-to-create-fade-in-effect-on-page-load-using-css/ */
+body{
+    background-color: black;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+/* styling the design for header 1 */
+h1{
+    text-transform: uppercase;
+    font-size: 50px;
+    opacity: 0;
+    letter-spacing: 8px;
+    text-shadow: 3px 4px 0px crimson;
+    animation: fadeIn 1.8s forwards;
+    transition: .3s ease;
+}
+/* adding a hover effect for it to transition to the user */
+h1:hover{
+    text-shadow: 0 0 15px crimson;
+    transform: scale(1.05);
+}
+
+/* Animation to face into the webpage */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.shadow_ronin{
+    margin-top: 30px;
+}
+
+/* from 43 to 62 is positioning and style for user */
+.img{
+    width: 250px;
+    border: 2px solid crimson;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+/* styling the design for the image and adding a hover effect for it to transition to the user */
+.img_shown{
+    display:flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px crimson;
+}
+
+/* simliar to teh style for image */
+#btn_shown{
+    background-color: black;
+    color: crimson;
+    border: 1.5px crimson solid;
+    padding: 12px 20px;
+    font-size: 16px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#btn_shown:hover{
+    background-color: crimson;
+    color: black;
+    box-shadow: 0 0 14px crimson;
+}

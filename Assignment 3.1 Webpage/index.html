@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- Html is a blueprint but, CSS and js get the styling and functionality -->
+<!-- We are linking our css to html DO NOT FORGET THIS OR IT WON'T WORK CORRECTLY -->
+    <!-- Header is like a banner of the website -->
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3.1 Webpage</title>
+    <!-- Linking structure to the html-->
+    <link rel="stylesheet" href="structure.css">
+    <!-- Center text for user -->
+</head>
+
+<!-- section is a chuck of content belongs together -->
+<body>
+<section class="shadow_ronin">
+    <h1 style="text-align: center;">Shadow Ronin</h1>
+    <!-- collecting teh context from different file -->
+    <!-- div class targeting a specific section of the code images below -->
+    <div class="image_shown">
+        <img src="images/appearing.png" class="appearing img">
+        <img src="images/joining.png" class="joining img">
+        <img src="images/jumping.png" class="jumping img">
+        <img src="images/running.png" class="running img">
+    </div>
+    <h2>Enter the Shadows</h2>
+    <p>A dark action experience</p>
+    <!-- button is display but, doesn't work from html -->
+    <button id="btn_shown">Reveal Message</button>
+    <!-- Message appears after button is clicked (js) -->
+    <p id="secretMessage" style="display: none;">Only the blade chooses its wielder.<br> The question is do you think the blade would choose you?</p>
+</section>
+</body>
+<!-- Linking functions to html-->
+<script src="functions.js"></script>
+</html>
